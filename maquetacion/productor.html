@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriMarket · Productor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="app-page producer-page">
+  <!-- Navegación superior que solo se muestra en la demo para cambiar de experiencia. -->
+  <header class="demo-toolbar">
+    <div class="brand-mini"><span class="brand-mark">⌁</span><strong>AgriMarket</strong></div>
+    <nav class="demo-nav"><a class="active" href="productor.html">Productor</a><a href="consumidor.html">Consumidor</a></nav>
+  </header>
+
+  <div class="app-shell">
+    <!-- Barra lateral del productor en escritorio. En móvil se convierte en navegación inferior. -->
+    <aside class="sidebar">
+      <div class="sidebar-head">
+        <div class="logo"><span class="logo-box">⌁</span><span>AgriMarket</span></div>
+        <small>Panel del productor</small>
+      </div>
+      <nav class="side-nav">
+        <button class="side-link active" data-screen="dashboard"><span>▦</span>Panel</button>
+        <button class="side-link" data-screen="publicar"><span>＋</span>Publicar producto</button>
+        <button class="side-link" data-screen="solicitudes"><span>☷</span>Solicitudes recibidas</button>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="profile-mini"><span class="avatar">U</span><div><strong>Manuel Gómez</strong><small>Productor · La Mesa</small></div></div>
+      <button class="side-link"><span>↪</span>Cerrar sesión</button>
+    </aside>
+
+    <main class="main-content">
+      <!-- Panel del productor -->
+      <section class="screen active" id="dashboard">
+        <div class="page-header">
+          <div><h1>Panel del productor</h1><p>Hola, Manuel. Así va tu venta esta semana.</p></div>
+          <button class="btn btn-primary" data-screen-target="publicar">＋ Publicar producto</button>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-icon">▣</span><div><strong>12</strong><span>Productos publicados</span></div></article>
+          <article class="stat-card"><span class="stat-icon warning">☷</span><div><strong>3</strong><span>Solicitudes pendientes</span></div></article>
+          <article class="stat-card"><span class="stat-icon">✓</span><div><strong>18</strong><span>Solicitudes aceptadas este mes</span></div></article>
+        </div>
+
+        <div class="section-title"><h2>Mis productos</h2><button>Ver todos</button></div>
+        <div class="product-grid">
+          <article class="product-card"><div class="product-photo fruit-banano">🍌</div><div class="product-info"><h3>Banano</h3><div class="price"><b>$2.800</b><span>/ kilo</span></div><hr><p>⌖ La Mesa, Cundinamarca</p><p>◯ Publicado por ti</p></div></article>
+          <article class="product-card"><div class="product-photo fruit-cafe">☕</div><div class="product-info"><h3>Café pergamino</h3><div class="price"><b>$18.000</b><span>/ kilo</span></div><hr><p>⌖ La Mesa, Cundinamarca</p><p>◯ Publicado por ti</p></div></article>
+          <article class="product-card"><div class="product-photo fruit-mango">🥭</div><div class="product-info"><h3>Mango Tommy</h3><div class="price"><b>$3.500</b><span>/ kilo</span></div><hr><p>⌖ La Mesa, Cundinamarca</p><p>◯ Publicado por ti</p></div></article>
+        </div>
+
+        <div class="section-title"><h2>Solicitudes recientes</h2><button>Ver todas</button></div>
+        <div class="request-table">
+          <div class="request-row request-head"><span>Consumidor</span><span>Producto</span><span>Cantidad</span><span>Estado</span></div>
+          <div class="request-row"><span><b>Tatiana Torres</b><small>Bogotá D.C.</small></span><span>Banano</span><span>5 kilos</span><span><em class="badge pending">◷ Pendiente</em></span></div>
+          <div class="request-row"><span><b>Camilo Torres</b><small>Girardot</small></span><span>Café pergamino</span><span>3 kilos</span><span><em class="badge accepted">✓ Aceptada</em></span></div>
+        </div>
+      </section>
+
+      <!-- Publicar producto -->
+      <section class="screen" id="publicar">
+        <div class="page-header"><div><h1>Publicar producto</h1><p>Completa los datos para que los consumidores puedan encontrarlo en el catálogo.</p></div></div>
+        <div class="publish-layout">
+          <form class="form-card" onsubmit="return false">
+            <h2>Datos del producto</h2>
+            <div class="form-grid">
+              <label>Nombre del producto<input type="text" placeholder="Ej. Banano" /></label>
+              <label>Unidad<select><option>Kilo</option><option>Libra</option><option>Unidad</option></select></label>
+              <label>Precio<input type="number" placeholder="$ 2.800" /></label>
+              <label>Cantidad disponible<input type="number" placeholder="120" /></label>
+              <label>Estado<select><option>Disponible</option><option>Agotado</option></select></label>
+              <label>Municipio<input type="text" placeholder="La Mesa, Cundinamarca" /></label>
+              <label class="full">Descripción<textarea placeholder="Cuéntale al consumidor cómo cultivas y cosechas este producto."></textarea></label>
+            </div>
+            <div class="form-actions"><button class="btn btn-secondary" data-screen-target="dashboard">Cancelar</button><button class="btn btn-primary" data-screen-target="success">✓ Guardar y publicar</button></div>
+          </form>
+          <aside class="preview-column"><h3>Fotografía</h3><div class="upload-box">↑<strong>Sube una foto clara del producto</strong><small>JPG o PNG · máx. 5 MB</small></div><h3>Así se verá tu producto</h3><article class="product-card"><div class="product-photo fruit-banano">🍌</div><div class="product-info"><h3>Banano</h3><div class="price"><b>$2.800</b><span>/ kilo</span></div><hr><p>⌖ La Mesa, Cundinamarca</p></div></article></aside>
+        </div>
+      </section>
+
+      <!-- Solicitudes -->
+      <section class="screen" id="solicitudes">
+        <div class="page-header"><div><h1>Solicitudes recibidas</h1><p>Administra las solicitudes de compra de tus productos.</p></div></div>
+        <div class="tabs"><button class="active">Todas</button><button>Pendientes</button><button>Aceptadas</button><button>Rechazadas</button></div>
+        <div class="requests-list">
+          <article class="request-card"><div><b>Tatiana Torres</b><small>Bogotá D.C. · Banano</small></div><strong>5 kilos</strong><em class="badge pending">◷ Pendiente</em><div class="request-actions"><button class="btn btn-primary">Aceptar</button><button class="btn btn-secondary">Rechazar</button></div></article>
+          <article class="request-card"><div><b>Camilo Torres</b><small>Girardot · Café pergamino</small></div><strong>3 kilos</strong><em class="badge accepted">✓ Aceptada</em></article>
+          <article class="request-card"><div><b>Laura Méndez</b><small>Chía · Mango Tommy</small></div><strong>10 kilos</strong><em class="badge rejected">× Rechazada</em></article>
+        </div>
+      </section>
+
+      <!-- Estado de publicación exitosa. -->
+      <section class="screen success-screen" id="success"><div class="success-icon">✓</div><h1>¡Producto publicado!</h1><p>Tu producto ya está disponible para los consumidores.</p><button class="btn btn-primary" data-screen-target="dashboard">Volver al panel</button></section>
+    </main>
+  </div>
+
+  <!-- Navegación móvil. -->
+  <nav class="mobile-nav"><button data-screen="dashboard">⌂<small>Inicio</small></button><button data-screen="publicar">＋<small>Publicar</small></button><button data-screen="solicitudes">☷<small>Solicitudes</small></button><button data-screen="perfil">◯<small>Perfil</small></button></nav>
+  <script src="js/app.js"></script>
+</body>
+</html>

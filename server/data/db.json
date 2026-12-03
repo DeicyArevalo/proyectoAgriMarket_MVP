@@ -1,0 +1,78 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "productorId": 1,
+      "nombre": "Banano",
+      "categoria": "Frutas",
+      "emoji": "🍌",
+      "precio": 2800,
+      "disponible": 120,
+      "finca": "Finca La Esperanza",
+      "municipio": "La Mesa, Cundinamarca"
+    },
+    {
+      "id": 2,
+      "productorId": 1,
+      "nombre": "Café pergamino",
+      "categoria": "Café",
+      "emoji": "☕",
+      "precio": 18000,
+      "disponible": 40,
+      "finca": "Finca La Esperanza",
+      "municipio": "La Mesa, Cundinamarca"
+    },
+    {
+      "id": 3,
+      "productorId": 1,
+      "nombre": "Mango Tommy",
+      "categoria": "Frutas",
+      "emoji": "🥭",
+      "precio": 3500,
+      "disponible": 80,
+      "finca": "Finca La Esperanza",
+      "municipio": "La Mesa, Cundinamarca"
+    },
+    {
+      "id": 4,
+      "productorId": 1,
+      "nombre": "Aguacate Hass",
+      "categoria": "Frutas",
+      "emoji": "🥑",
+      "precio": 7000,
+      "disponible": 0,
+      "finca": "Finca La Esperanza",
+      "municipio": "La Mesa, Cundinamarca"
+    }
+  ],
+  "solicitudes": [
+    {
+      "id": 1,
+      "productoId": 2,
+      "productoNombre": "Café pergamino",
+      "productorId": 1,
+      "consumidorId": 2,
+      "consumidorNombre": "Tatiana Torres",
+      "cantidad": 2,
+      "total": 36000,
+      "estado": "aceptada",
+      "fecha": "2026-11-10T15:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "productoId": 1,
+      "productoNombre": "Banano",
+      "productorId": 1,
+      "consumidorId": 2,
+      "consumidorNombre": "Tatiana Torres",
+      "cantidad": 8,
+      "total": 22400,
+      "estado": "pendiente",
+      "fecha": "2026-11-19T23:59:51.845Z"
+    }
+  ],
+  "siguiente": {
+    "producto": 5,
+    "solicitud": 3
+  }
+}

@@ -1,0 +1,12 @@
+/* Tokens del UI Kit de AgriMarket (incluye los ajustes de contraste de la sección 8.6.2) */
+:root{
+  --primary:#2E5E3E; --primary-mid:#3F7A55; /* #3F7A55: ajuste de contraste (5.09:1) */
+  --primary-light:#EAF4EC;
+  --amber-text:#7A5C00; --amber-bg:#FFF4D6;  /* ajuste de contraste (5.71:1) */
+  --error:#C0392B; --info:#2E6E9E;
+  --text:#1F2A24; --text-2:#5C6B63;
+  --border:#E3E8E5; --field-border:#7E8C84;  /* borde de campo (3.52:1) */
+  --bg:#FAFBFA; --white:#FFFFFF;
+  --radius:12px; --s1:8px; --s2:16px; --s3:24px; --s4:32px;
+  --font-title:'Poppins',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}

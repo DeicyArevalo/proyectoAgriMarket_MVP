@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriMarket · Consumidor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="app-page consumer-page">
+  <header class="consumer-topbar">
+    <a class="consumer-logo" href="index.html"><span class="consumer-logo-mark">✿</span><strong>AgriMarket</strong></a>
+    <nav class="consumer-topnav"><button class="active" data-screen="catalogo">Catálogo</button><button data-screen="historial">Historial de solicitudes</button></nav>
+    <button class="consumer-user"><span class="avatar">T</span><span>Tatiana Torres</span><span aria-hidden="true">⌄</span></button>
+  </header>
+  <div class="app-shell consumer-shell">
+    <main class="main-content">
+      <!-- Catálogo principal. -->
+      <section class="screen active" id="catalogo">
+        <div class="page-header"><div><h1>Lo mejor del campo, cerca de ti</h1><p>Compra directamente a pequeños productores de tu región, sin intermediarios.</p></div><button class="btn btn-primary" data-screen-target="explorar">⌕ Explorar</button></div>
+        <div class="hero-banner"><div><span class="eyebrow">Productos frescos</span><h2>Del campo a tu mesa</h2><p>Encuentra productos locales y apoya a productores de tu región.</p></div><div class="hero-fruit">🥬🍅🥕</div></div>
+        <div class="section-title"><h2>Productos destacados</h2><button data-screen-target="explorar">Ver todos</button></div>
+        <div class="product-grid">
+          <article class="product-card clickable" data-screen-target="detalle"><div class="product-photo fruit-banano">🍌</div><div class="product-info"><h3>Banano</h3><div class="price"><b>$2.800</b><span>/ kilo</span></div><hr><p>⌖ La Mesa, Cundinamarca</p><p>◯ Manuel Gómez</p></div></article>
+          <article class="product-card"><div class="product-photo fruit-cafe">☕</div><div class="product-info"><h3>Café pergamino</h3><div class="price"><b>$18.000</b><span>/ kilo</span></div><hr><p>⌖ La Mesa, Cundinamarca</p><p>◯ Ana Gómez</p></div></article>
+          <article class="product-card"><div class="product-photo fruit-mango">🥭</div><div class="product-info"><h3>Mango Tommy</h3><div class="price"><b>$3.500</b><span>/ kilo</span></div><hr><p>⌖ La Mesa, Cundinamarca</p><p>◯ Manuel Gómez</p></div></article>
+        </div>
+      </section>
+
+      <!-- Exploración con buscador y filtros. -->
+      <section class="screen" id="explorar"><div class="page-header"><div><h1>Explorar productos</h1><p>Encuentra alimentos frescos de productores cercanos.</p></div></div><div class="search-row"><input type="search" placeholder="Buscar producto..."/><select><option>Todos los municipios</option><option>La Mesa</option><option>Bogotá</option></select></div><div class="product-grid"><article class="product-card clickable" data-screen-target="detalle"><div class="product-photo fruit-banano">🍌</div><div class="product-info"><h3>Banano</h3><div class="price"><b>$2.800</b><span>/ kilo</span></div><hr><p>⌖ La Mesa, Cundinamarca</p></div></article><article class="product-card"><div class="product-photo fruit-cafe">☕</div><div class="product-info"><h3>Café pergamino</h3><div class="price"><b>$18.000</b><span>/ kilo</span></div><hr><p>⌖ La Mesa, Cundinamarca</p></div></article><article class="product-card"><div class="product-photo fruit-mango">🥭</div><div class="product-info"><h3>Mango Tommy</h3><div class="price"><b>$3.500</b><span>/ kilo</span></div><hr><p>⌖ La Mesa, Cundinamarca</p></div></article></div></section>
+
+      <!-- Detalle de producto y solicitud. -->
+      <section class="screen" id="detalle"><button class="back-link" data-screen-target="catalogo">← Volver al catálogo</button><div class="detail-layout"><div class="detail-photo fruit-banano">🍌</div><div class="detail-info"><span class="eyebrow">Producto local</span><h1>Banano</h1><div class="detail-price">$2.800 <span>/ kilo</span></div><p class="muted">La Mesa, Cundinamarca</p><p>Banano fresco cosechado directamente por pequeños productores. Disponible para entrega o recogida.</p><div class="producer-box"><span class="avatar">M</span><div><b>Manuel Gómez</b><small>Productor · La Mesa</small></div></div><label class="quantity-label">Cantidad a solicitar<div class="quantity"><button>−</button><strong>5 kilos</strong><button>＋</button></div></label><label>Dirección de entrega<input value="Cra. 15 # 85-20, Bogotá D.C." /></label><button class="btn btn-primary full" data-screen-target="confirmacion">Enviar solicitud</button></div></div></section>
+
+      <!-- Historial. -->
+      <section class="screen" id="historial"><div class="page-header"><div><h1>Mis solicitudes</h1><p>Consulta el estado de tus pedidos.</p></div></div><div class="tabs"><button class="active">Todas</button><button>Pendientes</button><button>Aceptadas</button><button>Rechazadas</button></div><div class="requests-list"><article class="request-card"><div><b>Banano</b><small>Solicitud #AM-1042</small></div><strong>5 kilos · $14.000</strong><em class="badge pending">◷ Pendiente</em></article><article class="request-card"><div><b>Café pergamino</b><small>Solicitud #AM-1038</small></div><strong>3 kilos · $54.000</strong><em class="badge accepted">✓ Aceptada</em></article><article class="request-card"><div><b>Aguacate Hass</b><small>Solicitud #AM-1027</small></div><strong>2 kilos · $14.000</strong><em class="badge rejected">× Rechazada</em></article></div></section>
+
+      <!-- Perfil. -->
+      <section class="screen" id="perfil"><div class="page-header"><div><h1>Perfil</h1><p>Administra tus datos personales.</p></div></div><div class="profile-card"><span class="profile-avatar">T</span><h2>Tatiana Torres</h2><p>Tatiana@ejemplo.com</p><em class="role-tag">Consumidor</em><div class="profile-data"><div><span>Municipio</span><b>Bogotá D.C.</b></div><div><span>Rol</span><b>Consumidor</b></div><div><span>Solicitudes enviadas</span><b>6</b></div></div><button class="btn btn-secondary full" data-screen-target="historial">Mis solicitudes</button><button class="btn btn-danger full">Cerrar sesión</button></div></section>
+
+      <!-- Modal de confirmación. -->
+      <section class="screen success-screen" id="confirmacion"><div class="success-icon">✓</div><h1>Solicitud enviada</h1><p>Tu solicitud fue enviada al productor. Podrás consultar su estado desde “Mis solicitudes”.</p><button class="btn btn-primary" data-screen-target="historial">Ver mis solicitudes</button></section>
+    </main>
+  </div>
+  <nav class="mobile-nav"><button data-screen="catalogo">⌂<small>Inicio</small></button><button data-screen="explorar">⌕<small>Explorar</small></button><button data-screen="historial">☷<small>Solicitudes</small></button><button data-screen="perfil">◯<small>Perfil</small></button></nav>
+  <script src="js/app.js"></script>
+</body>
+</html>
