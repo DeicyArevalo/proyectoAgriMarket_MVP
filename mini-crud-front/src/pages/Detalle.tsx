@@ -7,6 +7,7 @@ import { useAsync } from '../hooks/useAsync'
 import { useSession } from '../hooks/useSession'
 import { productosService, solicitudesService } from '../services/api'
 import { calcularTotal, formatCOP, validarCantidad } from '../utils/format'
+import { Foto, slugProducto } from '../components/Foto'
 
 export default function Detalle() {
   const { id } = useParams()
@@ -42,7 +43,7 @@ export default function Detalle() {
     <ConsumidorLayout>
       <p style={{ marginBottom: 16 }}><Link to="/catalogo">← Volver al catálogo</Link></p>
       <div className="detail">
-        <div className="photo" aria-hidden="true">{p.emoji}</div>
+        <Foto src={`/img/productos/${slugProducto(p.nombre)}.jpg`} alt={p.nombre} fallback={p.emoji} />
         <div style={{ display: 'grid', gap: 16 }}>
           <div>
             {p.disponible > 0 ? <span className="badge badge-ok">Disponible</span> : <span className="badge badge-no">No disponible</span>}

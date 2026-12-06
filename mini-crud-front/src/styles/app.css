@@ -51,7 +51,7 @@ a{color:var(--primary);text-decoration:none}
 .photo{overflow:hidden}
 .photo img{width:100%;height:100%;object-fit:cover;display:block}
 .product{display:block;color:inherit}
-.product .photo{height:160px;border-bottom-left-radius:0;border-bottom-right-radius:0}
+.product .photo{aspect-ratio:4/3;height:auto;border-bottom-left-radius:0;border-bottom-right-radius:0}
 .product .info{padding:var(--s2);display:grid;gap:4px;background:var(--primary-light);border-radius:0 0 var(--radius) var(--radius)}
 .product{border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:var(--white)}
 .product.off{opacity:.6}
@@ -105,7 +105,7 @@ tr:last-child td{border-bottom:0}
 
 /* Detalle */
 .detail{display:grid;gap:var(--s3)}
-.detail .photo{height:260px;font-size:96px}
+.detail .photo{aspect-ratio:1/1;height:auto;font-size:96px}
 .qty{display:flex;align-items:center;gap:var(--s1)}
 .qty .btn{min-width:48px;padding:0}
 .qty input{width:96px;text-align:center}
