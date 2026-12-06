@@ -48,6 +48,8 @@ a{color:var(--primary);text-decoration:none}
 .photo.cafe{background:linear-gradient(135deg,#C9A87A,#8B6B43)}
 .photo.mango{background:linear-gradient(135deg,#F2B35C,#D9703B)}
 .photo.aguacate{background:linear-gradient(135deg,#8DB36B,#4C6B35)}
+.photo{overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
 .product{display:block;color:inherit}
 .product .photo{height:160px;border-bottom-left-radius:0;border-bottom-right-radius:0}
 .product .info{padding:var(--s2);display:grid;gap:4px;background:var(--primary-light);border-radius:0 0 var(--radius) var(--radius)}
